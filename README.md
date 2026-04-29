@@ -33,3 +33,16 @@ An intelligent health assistant built using Salesforce Agentforce, Flows, and Da
 - Workout planning
 - Weekly health reports
 - Mobile integration
+## Screenshots
+
+### Dashboard / Analytics
+![](4af5bf31-addb-4012-acdd-d3b53b1b44f1.jpg)
+
+### Health Tracking Flow
+![](82506087-67af-49b8-a3e1-83e28f4d36f7.jpg)
+
+### Salesforce Automation
+![](7aeb0987-b5b8-4408-9e57-3efb11e4e240.jpg)
+
+### Project Interface
+![](3c8b26eb-b359-4b49-a8ae-5d932ac833d5.jpg)
