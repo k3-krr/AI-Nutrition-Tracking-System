@@ -1,3 +1,14 @@
+<h1 align="center">🥗 AI-Powered Nutrition Tracking System</h1>
+
+<p align="center">
+Built using Salesforce Agentforce, Flows, Dashboards & AI Automation
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Salesforce-Agentforce-blue"/>
+<img src="https://img.shields.io/badge/AI-Health%20Assistant-green"/>
+<img src="https://img.shields.io/badge/Status-Completed-brightgreen"/>
+</p>
 🚀 AI-Powered Nutrition Tracking System
 
 An intelligent health assistant built using Salesforce Agentforce, Flows, and Dashboards to help users track BMI, calories, nutrition, and health trends through conversational input.
